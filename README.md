@@ -27,7 +27,6 @@ Includes data prep, training, saved model, and an interactive CLI for quick pred
 - `scikit-learn`
 - `datasets`
 - `pyarrow`  
-(Plus transitive dependency `joblib` used to save/load models.)
 
 ---
 
@@ -51,26 +50,35 @@ sentiment-predictor/
 
 ### 1) Clone
 ```bash
-git clone https://github.com/<your-username>/sentiment-predictor.git
+git clone https://github.com/AhmedAli2003/sentiment-predictor.git
+```
+```bash
 cd sentiment-predictor
 ```
+
 ### 2) Create & activate a virtual environment
 #### Windows (PowerShell)
+Prefer Python 3.12 on Windows
 ```bash
-# Prefer Python 3.12 on Windows
 py -3.12 -m venv .venv
+```
+```bash
 .\.venv\Scripts\Activate.ps1
 ```
 
 #### macOS / Linux
 ```bash
 python3.12 -m venv .venv
+```
+```bash
 source .venv/bin/activate
 ```
 
 ### 3) Install dependencies
 ```bash
 pip install -U pip
+```
+```bash
 pip install -r requirements.txt
 ```
 
@@ -159,4 +167,4 @@ Thanks to Hugging Face for the datasets hub and to the original IMDb dataset aut
 
 **Libraries**: scikit-learn, pandas, pyarrow, joblib
 
-This repository is intended for **educational/research** use.
+> This repository is intended for **educational/research** use.
