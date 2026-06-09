@@ -1,3 +1,4 @@
+# A baseline sentiment analysis model using TF-IDF features and logistic regression.
 import json
 import re
 from pathlib import Path

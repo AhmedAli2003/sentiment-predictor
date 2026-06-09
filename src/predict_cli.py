@@ -1,3 +1,4 @@
+# A simple command-line interface to load the trained model and predict sentiment for user input.
 from pathlib import Path
 from joblib import load
 import re

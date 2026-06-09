@@ -1,4 +1,4 @@
-# Sentiment Predictor (IMDb)
+# NLP Sentiment Predictor (IMDb)
 
 A simple, production-friendly sentiment analysis project.  
 Baseline: **TF-IDF + Logistic Regression** trained on the **IMDb 50k** movie reviews (via 🤗 `datasets`).  

@@ -1,3 +1,4 @@
+# A simple text preprocessing function to clean and normalize input text for sentiment analysis.
 import re
 
 NEG_CONTRACTION = re.compile(r"n['’]t\b", flags=re.I)

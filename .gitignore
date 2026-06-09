@@ -1,3 +1,4 @@
+# Ignore virtual environment, data, models, and Python cache files.
 .venv
 data
 models
